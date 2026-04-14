@@ -15,26 +15,24 @@ Scraping engineer. Anti-bot, captcha, proxy rotation, Playwright. Python.
 
 Released under MIT.
 
-- **[captcha-toolkit](https://github.com/EquationTec/captcha-toolkit)** —
+- **[captcha-toolkit](https://github.com/EquationTec/captcha-toolkit)**:
   classical-CV captcha solvers. Broken-circle shipped; silhouette, slider,
   rotate planned. Synthetic fixtures, zero third-party assets in repo.
-- **[pw-stealth-kit](https://github.com/EquationTec/pw-stealth-kit)** —
+- **[pw-stealth-kit](https://github.com/EquationTec/pw-stealth-kit)**:
   Playwright init script covering 13 detection vectors (webdriver, canvas,
   WebGL, AudioContext, WebRTC, iframe toString, screen, etc.) plus
   human-like mouse and timing primitives.
-- **[proxy-rotator](https://github.com/EquationTec/proxy-rotator)** —
+- **[proxy-rotator](https://github.com/EquationTec/proxy-rotator)**:
   async proxy pool. Round-robin / random / least-used strategies,
   exponential-backoff cooldown, sticky sessions, tag filtering, health
   checks via injectable probe. Integrations for Playwright, httpx, requests.
 
-Each repo ships with pinned-SHA CI, ruff + pytest, and docs aimed at a
-technical reader skimming in under a minute.
+Each repo ships with pinned-SHA CI, ruff + pytest, and terse docs.
 
 ## Stack
 
-Python 3.10+ primary. Playwright, httpx, OpenCV, asyncio. Comfortable in
-Linux/systemd/nginx for deployment. Prior experience in security research,
-threat intel, and quant research systems.
+Python 3.10+ primary. Playwright, httpx, OpenCV, asyncio. Linux/systemd/nginx
+for deployment. Prior work: security research, threat intel, quant systems.
 
 ## Contact
 
