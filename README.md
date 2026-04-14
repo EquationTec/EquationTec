@@ -13,7 +13,7 @@ Scraping engineer. Anti-bot, captcha, proxy rotation, Playwright. Python.
 
 ## Open-source
 
-Released under MIT, no hidden strings. Happy to walk through the code on a call.
+Released under MIT.
 
 - **[captcha-toolkit](https://github.com/EquationTec/captcha-toolkit)** —
   classical-CV captcha solvers. Broken-circle shipped; silhouette, slider,
